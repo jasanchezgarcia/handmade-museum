@@ -9,6 +9,7 @@ Bookbinding is a process that involves assembling [[bookbinding-tools|tools and 
 ## Things to Keep in Mind 
 When bookbinding there are several important things to keep in mind to make sure that bind is going to hold it's structure over time. The first thing to keep in mind is that the processes can take hours to several days when it comes to gluing items together. Second, cutting your pieces of paper can be a long and boring preparation because you want your text block to look professional after a long day of repeating the same step. Third, is cutting your chipboard according to the grain direction which you test by bending your chipboard and cutting your cover according to the most flexible side. Finally, after your done making your masterpiece you be able to understand [[what-is-bookbinding|why bookbinding is important]]. 
 
+[Bookbinding image](../assets/bookbinding-image.jpg)
 ## Step by Step List
 * Cut and Assemble Signatures
 * Sewing Signatures
@@ -16,3 +17,4 @@ When bookbinding there are several important things to keep in mind to make sure
 * Measure Chipboard 
 * Assemble Case 
 * Glue case and Paper Block Together 
+[Learn bookbinding starter guide](../assets/learn-bookbinding-starter-guide.pdf) 
