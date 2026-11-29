@@ -17,4 +17,5 @@ When bookbinding there are several important things to keep in mind to make sure
 * Measure Chipboard 
 * Assemble Case 
 * Glue case and Paper Block Together 
-[Learn bookbinding starter guide](../assets/learn-bookbinding-starter-guide.pdf) 
+
+[Learn more about bookbinding](../assets/learn-bookbinding-starter-guide.pdf) 
