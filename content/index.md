@@ -41,5 +41,4 @@ You can add more pages to your website by adding more Markdown files to the `con
 - [[painting/index|Painting]]
 - [[sewing/index|Sewing]]
 - [[bookbinding/index|Bookbinding]]
-- [[screen-printing/index|Screen Printing]]
 - [[stop-animation/index|Stop Animation]]
