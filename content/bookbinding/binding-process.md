@@ -1,9 +1,9 @@
 ---
 title: Bookbinding Process
 ---
-![[bookbinding-process.jpg]]
+![bookbinding process](bookbinding-process.jpg)
 # Bookbinding Process
-Bookbinding is a process that involves assembling [[bookbinding-tools|tools and materials]] to create a book or sketchbook. The process typically starts with cutting, organizing, and folding sheets of paper into section called signatures. After assembling the signatures you will sew them together then apply glue and a small peace of mull to secure the spine. After waiting for the glue to dry you will measure the width and heigh of the paper block to cut out your chipboard an end pages. Finally, the book will be pressed while you glue down your preferred material on to the chipboard which will become the case of the paper block. After everything is ready you simply have to place your paper block on the spine and glue your paper block on to the case. This should be the general processes of assembling a book. 
+Bookbinding is a process that involves assembling [[bookbinding-tools|tools and materials]] to create a book or sketchbook. The process typically starts with cutting, organizing, and folding sheets of paper into section called signatures. After assembling the signatures you will sew them together then apply glue and a small peace of mull to secure the spine. After waiting for the glue to dry you will measure the width and height of the paper block to cut out your chipboard an end pages. Finally, the book will be pressed while you glue down your preferred material on to the chipboard which will become the case of the paper block. After everything is ready you simply have to place your paper block on the spine and glue your paper block on to the case. This should be the general processes of assembling a book. 
 
 >Greatness comes with great responsibility.  
 ## Things to Keep in Mind 

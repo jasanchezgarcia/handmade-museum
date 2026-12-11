@@ -9,6 +9,7 @@ Before we had the "pottery wheel", we used to create vases and other containers 
 
 Turntables were a piece of wood mounted on axis which acted similar to pottery wheels by simply rotating the piece of wood. The turntable dates back to ancient Egypt 2,000 years ago. However, the pottery wheel started its giant leap around 3000 BC by implementing a flywheel that used "rotational Kinetic energy"(The Pottery Wheel n.d.). This started what we know today as the pottery wheel. 
 
+>"Clay and Wheel, they teach us." - Hamada Shoji
 ### The Importance of the Pottery Wheel 
 The importance of the pottery wheel is because it has turned into an important tool that artist need to create ceramic art. Artist Use this tool to create object like cups, vases, plates, and containers. The pottery tool is used to keep everything symmetrical as you view the sculpture in different angles. 
 

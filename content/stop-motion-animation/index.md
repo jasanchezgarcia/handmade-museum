@@ -6,8 +6,8 @@ Stop animation usually incorporates handmade clay characters or objects created 
 
 
 ## Articles
-* [[history-of-stop-animation|History of Stop Animation]]
+* [[history-of-stop-motion-animation|History of Stop Animation]]
 * [[animation-editing|Animation Editing]]
-* [[set-and-prop|Setup And Props]]
+* [[environment|Environments]]
 * [[storyboarding|Storyboarding]]
-* [[stop-animation-creations|Stop Animation Creations]]
+* [[character-design|Character Design]]

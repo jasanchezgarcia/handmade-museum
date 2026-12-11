@@ -1,9 +1,9 @@
 ---
 title: Why is Bookbinding Important
 ---
-![[why-bookbinding-is-important 1.jpg]]
+![why bookbinding is important](bookbinding-important.jpg)
 # The Importance of Bookbinding
-Bookbinding is importance because it help preserve history, stories, art, and amazing historical records. Bookbinding is an art itself because in this day in age where things can be easily digitalized we tend to forget how good it is to have a hobby and learn different things. Yes the processes can be hard to get a hold of, but the skills, [[types-of-bookbinding|methods]], and [[binding-process|process]] can be unreplaceable. 
+Bookbinding is important because it help preserve history, stories, art, and amazing historical records. Bookbinding is an art itself because in this day in age where things can be easily digitalized we tend to forget how good it is to have a hobby and learn different things. Yes the processes can be hard to get a hold of, but the skills, [[types-of-bookbinding|methods]], and [[binding-process|process]] can be unreplaceable. 
 
 >Bookbinding has created history. 
 ## Without Books What Would Happen?

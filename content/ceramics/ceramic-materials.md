@@ -4,7 +4,7 @@ title: Ceramic Materials
 ![Clay Tools|444](clay-tools.jpg)
 Date: 12/10/2026
 ## Materials Needed for The Job
-Discovering a new hobby can be intimidating because sometimes we don't know what we need or what are the basic materials to start off with. However you don't need to spend lot's of money on fancy tools, what you would need is a soft sponge, wire cutter, rolling pan, clay, a needle tool, and a trusty table. Some of these items can be found at your local dollar tree or at a craft store. As for clay it can get expensive, but many recommend to use earthenware clay because they are known to be beginner friendly and require less heat (Ceramik Team, 2026). 
+Discovering a new hobby can be intimidating because sometimes we don't know what we need or what are the basic materials to start off with. However you don't need to spend lot's of money on fancy tools, or a [[clay-on-wheel|clay wheel]], what you would need is a soft sponge, wire cutter, rolling pan, clay, a needle tool, and a trusty table. Some of these items can be found at your local dollar tree or at a craft store. As for clay it can get expensive, but many recommend to use earthenware clay because they are known to be beginner friendly and require less heat (Ceramik Team, 2026). 
 
 
 >Less is more

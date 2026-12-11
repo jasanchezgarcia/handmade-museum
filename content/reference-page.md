@@ -15,4 +15,11 @@ Lesley. (2024, May 28). Potter's wheel Potter's wheel history: How ancient potte
 
 Soul Ceramics Team. (n.d.). Types of clay for pottery: The main clay types. Soul Ceramics. https://www.soulceramics.com/pages/types-of-clay#s1-what-is-earthenware-clay
 
+Gosia z CottonBee. (2019, August 23). Basic sewing techniques – review. CottonBee. [https://ctnbee.com/blog/en/basic-sewing-techniques-review/](https://ctnbee.com/blog/en/basic-sewing-techniques-review/) 
+
+Jess. (2025, April 10). What is sewing? The evolution of a timeless art. Superprof. [https://www.superprof.com/blog/sewing-history/](https://www.superprof.com/blog/sewing-history/) 
+
+Swanson, A. (2024, January 25). The importance of sewing in today’s lifestyle. The LeSabre. [https://thelesabre.com/73796/showcase/the-importance-of-sewing-in-todays-lifestyle/](https://thelesabre.com/73796/showcase/the-importance-of-sewing-in-todays-lifestyle/) 
+
+he LeSabre. (n.d.). The importance of sewing in today's lifestyle. [https://thelesabre.com/73796/showcase/the-importance-of-sewing-in-todays-lifestyle/](https://thelesabre.com/73796/showcase/the-importance-of-sewing-in-todays-lifestyle/)
 

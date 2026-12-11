@@ -4,7 +4,7 @@ title: History of Ceramics
 ![Clay Pots](clay-pots.jpg)
 date: 12/9/2026
 ## What is Ceramics
-Ceramics is one of the oldest practices throughout centuries which became beneficial by creating objects that will help people store goods. Ceramics is made out of clay or a [[types-of-clay|variety of clay]] which can be found in different parts of the world. Just like any art medium you have the creative freedom to create just about everything like pots, coffee mugs, picture frames, ovens, and so much more. 
+Ceramics is one of the oldest practices. Throughout centuries which became beneficial by creating objects that will help people store goods. Ceramics is made out of clay or a [[types-of-clay|variety of clay]] which can be found in different parts of the world. Just like any art medium you have the creative freedom to create just about everything like pots, coffee mugs, picture frames, ovens, and so much more. 
 
 > Everything you can imagine is real- **Pablo Picasso**
 

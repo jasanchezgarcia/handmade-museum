@@ -8,7 +8,7 @@ First lets start off by understanding what clay is, clay is made out of rocks th
 
 > Pottery has it's own language and inherent laws- **Bernard Leach**
 ### How Are They Different
-As mentioned before their about 6 types of clay that have different texture and different contents. For example, some can be softs and easy to mold while other might require more strength and moister to keep them form hardening. They also require different temperature to cook them in the kiln or they don't require heat to harden because some are made out of air dry clay. Although they might be different they all use [[ceramic-metirals|the same materials]].
+As mentioned before their about 6 types of clay that have different texture and different contents. For example, some can be softs and easy to mold while other might require more strength and moister to keep them form hardening. They also require different temperature to cook them in the kiln or they don't require heat to harden because some are made out of air dry clay. Although they might be different they all use [[ceramic-materials|the same materials]].
 
 #### Clays and The Temperature They Require
 * Earthenware clay requires a 1,745 F - 2,012 F

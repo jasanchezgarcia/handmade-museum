@@ -1,7 +1,7 @@
 ---
 title: What is Bookbinding
 ---
-![[what-is-bookbinding 1.jpg]]
+![what is bookbinding](what-is-bookbinding.jpg)
 # The History of Bookbinding
 To understand what bookbinding is, we will have to start with the history and how it came to be. One of our first examples will be the Egyptian scrolls because they constructed something that will hold their important documents. As time progressed, different needs started to appear like creating specific books for drawing, stories, and documents. 
 
